@@ -128,9 +128,10 @@ def script_load(settings):
     pass
 
 def script_defaults(settings):
-    obs.obs_data_set_default_int(settings, "check_interval_sec", 5)
-    obs.obs_data_set_default_int(settings, "silence_timeout_sec", 10)
+    obs.obs_data_set_default_int(settings, "check_interval_sec", 1)
+    obs.obs_data_set_default_int(settings, "silence_timeout_sec", 300)
 
 def script_unload():
     obs.script_log(obs.LOG_INFO, "2")
+
     obs.timer_remove(check_audio_and_reload)
