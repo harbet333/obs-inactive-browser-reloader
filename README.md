@@ -6,6 +6,7 @@ auto refresh browser source if there has been no audio stream for a specified am
 
 Скрипт для **OBS 32.0.2** на Python, который автоматически перезагружает источник "Браузер", если в нём пропадает звук. Делался специально для донатных сервисов, которые любят "отваливаться"
 
+Python 3.10
 ---
 
 ### Основные функции
@@ -30,7 +31,7 @@ auto refresh browser source if there has been no audio stream for a specified am
 
 ### Установка и запуск
 0. **ВАЖНО, В СВОЙСТВАХ ИСТОЧНИКА ДОЛЖНА СТОЯТЬ ГАЛКА"УПРАВЛЕНИЕ АУДИО ЧЕРЕЗ ОБС"**
-1. **Скачайте файл:** Сохраните код как `refresherEN.py`.
+1. **Скачайте файл:** Сохраните код как `refresherBY.py`.
 2. **Добавьте в OBS:** * Перейдите в `Инструменты` -> `Скрипты`.
    * Нажмите `+` и выберите ваш файл.
 3. **Настройте Python:** * Убедитесь, что во вкладке "Настройки Python" указан путь к установленной версии Python (обычно 3.10 или выше).
@@ -55,6 +56,7 @@ auto refresh browser source if there has been no audio stream for a specified am
 
 A Python script for **OBS 32.0.2** that automatically reloads a "Browser" source if its audio disappears. Specifically designed for donation alerts and widgets that tend to "freeze" or lose connection.
 
+Python 3.10
 ---
 
 ### Key Features
